@@ -1,0 +1,9 @@
+Write exactly 3 friendly appointment reminder SMS templates for a clinic.
+
+Rules:
+- Each template must be under 160 characters including spaces. Aim for about 120 characters.
+- Use only the placeholders {name} and {time}. Do not include any other personal details.
+- Keep the tone warm, polite and short. Invite the person to reply or call if they need to reschedule.
+- Do not mention any health condition, diagnosis, treatment, medication or medical advice.
+
+Return ONLY a JSON array containing exactly 3 strings. No explanation, no markdown, no code fences.
